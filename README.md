@@ -35,7 +35,7 @@ npm run dev
 ```
 
 ## Documentación incluida
-- `Manual_Tecnico_HIGHSOFT_v5.docx (2).pdf`
+- `Manual_Tecnico_HIGHSOFT_v5.docx.pdf`
 - `Operación del sistema High Life Spa and Bar.pdf`
 
 ## Autores
